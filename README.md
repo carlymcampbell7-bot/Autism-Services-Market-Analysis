@@ -4,7 +4,7 @@ A state-level screening tool that shows where the need for autism services is gr
 
 **Live dashboard:** https://public.tableau.com/views/AutismServicesMarketOpportunitybyState/Dashboard1
 
-<!-- Add a screenshot taken from the published page: ![Dashboard screenshot](docs/dashboard.png) -->
+![Dashboard screenshot](docs/dashboard.png)
 
 ## Business question
 
