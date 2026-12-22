@@ -31,35 +31,35 @@ Decision IDs (D1 to D12) refer to the decisions listed in [`project_summary.md`]
 ### `raw_idea_2020_21` (raw)
 
 - **Source:** IDEA Section 618 Child Count and Educational Environments, school year 2020-21
-- **Link:** https://catalog.data.gov/dataset/2020-21-state-level-data-file-and-supporting-documentation-part-b-child-count-educational-
+- **Link:** https://data.ed.gov/series/460b0e29-f237-45b6-aa27-566023c1901c
 - **File:** raw_idea_2020_21.csv
 - **Notes:** Loaded 'as is'. Header rows to skip = 5. 4 footer legend lines for -, x, * plus 1 blank row. Table has 16,227 rows incl. 1 blank row. Never edited.
 
 ### `raw_idea_2021_22` (raw)
 
 - **Source:** IDEA Section 618 Child Count and Educational Environments, school year 2021-22
-- **Link:** https://catalog.data.gov/dataset/2021-22-state-level-data-file-and-supporting-documentation-part-b-child-count-educational-
+- **Link:** https://data.ed.gov/series/460b0e29-f237-45b6-aa27-566023c1901c
 - **File:** raw_idea_2021_22.csv
 - **Notes:** Table has 16,227 rows incl. 1 blank row. 4 footer legend lines + 1 blank row. Never edited.
 
 ### `raw_idea_2022_23` (raw)
 
 - **Source:** IDEA Section 618 Child Count and Educational Environments, school year 2022-23
-- **Link:** https://catalog.data.gov/dataset/2022-23-state-level-data-file-and-supporting-documentation-part-b-child-count-educational-
+- **Link:** https://data.ed.gov/series/460b0e29-f237-45b6-aa27-566023c1901c
 - **File:** raw_idea_2022_23.csv
 - **Notes:** Table has 16,227 rows incl. 1 blank row. 4 footer legend lines + 1 blank row. Never edited.
 
 ### `raw_idea_2023_24` (raw)
 
 - **Source:** IDEA Section 618 Child Count and Educational Environments, school year 2023-24
-- **Link:** https://catalog.data.gov/dataset/2023-24-state-level-data-file-and-supporting-documentation-part-b-child-count-educational-
+- **Link:** https://data.ed.gov/series/460b0e29-f237-45b6-aa27-566023c1901c
 - **File:** raw_idea_2023_24.csv
 - **Notes:** Table has 16,228 rows incl. 2 blank rows. 5 footer lines (4 legend lines + a Sources line). Never edited.
 
 ### `raw_idea_2024_25` (raw)
 
 - **Source:** IDEA Section 618 Child Count and Educational Environments, school year 2024-25. Extraction date 7/30/2025; file specifications 002 and 089. U.S. Department of Education, Office of Special Education Programs (EDPass).
-- **Link:** https://catalog.data.gov/dataset/2024-25-state-level-data-file-and-supporting-documentation-part-b-child-count-educational-
+- **Link:** https://data.ed.gov/series/460b0e29-f237-45b6-aa27-566023c1901c
 - **File:** raw_idea_2024_25.csv
 - **Notes:** Table has 16,226 rows, 0 blank rows. No footer legend; the Sources line is in the header rows. Never edited.
 

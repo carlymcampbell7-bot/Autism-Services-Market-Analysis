@@ -22,7 +22,7 @@ This is a screening shortlist, not a ranking of the best places to work.
 
 | Source | What I used | Link |
 |---|---|---|
-| U.S. Department of Education, IDEA Section 618 State Part B Child Count and Educational Environments | Autism child counts by state, school years 2020-21 to 2024-25 | https://catalog.data.gov/dataset/idea-section-618-state-part-b-child-count-and-educational-environments |
+| U.S. Department of Education, IDEA Section 618 State Part B Child Count and Educational Environments | Autism child counts by state, school years 2020-21 to 2024-25 | https://data.ed.gov/series/460b0e29-f237-45b6-aa27-566023c1901c |
 | U.S. Census Bureau, State Population by Characteristics 2020-2025 (Vintage 2025) | Resident population by age, used as the denominator | https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-detail.html |
 | BACB / Lightcast, US Employment Demand for Behavior Analysts 2010-2025 (updated January 2026) | BCBA job postings in 2024 and 2025, top 30 states | https://www.bacb.com/wp-content/us_employmentdemand_ba/ |
 
