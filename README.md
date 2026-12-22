@@ -69,4 +69,4 @@ BigQuery sandbox tables expire after 60 days, so re-run the scripts if they disa
 
 ## About me
 
-I am Carly Campbell, a lead behavioral technician in San Diego with a degree in Child and Family Development, moving into data analytics. LinkedIn: [add your link]
+I am Carly Campbell, a lead behavioral technician in San Diego with a degree in Child and Family Development, moving into data analytics. LinkedIn: [linkedin.com/in/carly-campbell333](https://www.linkedin.com/in/carly-campbell333/)
