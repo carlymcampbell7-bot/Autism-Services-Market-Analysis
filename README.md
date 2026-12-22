@@ -52,7 +52,7 @@ The 12 tests include totals reconciled with the published Department of Educatio
 ## How to reproduce
 
 1. Create a BigQuery sandbox project and a dataset named `autism_market`.
-2. Load the seven raw tables: five IDEA files, the Census file and `data/bacb_bcba_postings - Sheet1.csv`. The loading settings are in `docs/`.
+2. Load the seven raw tables: five IDEA files, the Census file and `data/bacb_bcba_postings.csv`. The loading settings are in `docs/`.
 3. Run the scripts in `sql/` in this order:
    `01_dim_state.sql`, `02_stg_idea_autism.sql`, `03_stg_pop_3_21.sql`, `04_stg_bacb_postings.sql`, `05_idea_autism_state_year.sql`, `06_autism_rates.sql`, `07_state_summary.sql`, `08_opportunity_summary.sql`, `09_opportunity_quadrants.sql`
 4. Run the checks in `sql/00_tests.sql`.
