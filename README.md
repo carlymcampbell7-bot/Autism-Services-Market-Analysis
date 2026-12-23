@@ -64,7 +64,7 @@ BigQuery sandbox tables expire after 60 days, so re-run the scripts if they disa
 
 - `sql/`: numbered scripts, a profiling folder and the tests
 - `data/`: the BACB table I typed, with a note on its source
-- `docs/`: [data dictionary](docs/data_dictionary.md) (also as an [Excel file](docs/data_dictionary.xlsx)) and a [summary of my project log](docs/project_summary.md)
+- `docs/`: a [one-page summary](docs/one_page_summary.md), the [data dictionary](docs/data_dictionary.md) (also as an [Excel file](docs/data_dictionary.xlsx)), and a [summary of my project log](docs/project_summary.md)
 - `outputs/`: the two CSV files used in Tableau
 
 ## About me
